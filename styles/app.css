@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sen", ui-sans-serif, system-ui, sans-serif;
+
+  --color-white: #FFFFFF;
+  --color-black: #000000;
+  --color-purple: #A388EE;
+  --color-pink: #FFB2EF;
+  --color-blue: #69D2E7;
+  --color-red: #FF7A5C;
+  
+  --spacing-2: 8px;
+  --spacing-4: 16px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-16: 64px;
+  --spacing-32: 128px;
+  --spacing-64: 256px;
+
+  --breakpoint-sm: 390px;
+  --breakpoint-md: 1000px;
+}
+
+body {
+  max-width: 1280px;
+  margin: auto;
+}
+
+@utility header-sm {
+    @apply text-5xl font-bold
+  }
+
+@utility header {
+    @apply text-8xl font-bold
+  }
+
+@utility page-thin {
+    @apply text-6xl font-normal
+  }
+
+@utility page-thin-sm {
+    @apply text-3xl font-normal
+  }
+
+  
+@utility full-bleed {
+    @apply w-[100vw] ml-[calc(50%_-_50vw)];
+}
+
+
+
+@layer components {
+  .card-bold-l {
+    @apply text-4xl font-bold
+  }
+
+  .card-bold {
+    @apply text-3xl font-bold
+  }
+
+  .card-medium {
+    @apply text-2xl font-medium
+  }
+
+  .number-text {
+    @apply text-lg font-medium text-white
+  }
+}
+
+@media only screen and (max-width: 1280px) {
+    .phone {
+        display: none;
+    }
+  }
+
+@media only screen and (max-width: 624px) {
+    .phone-small {
+        display: none;
+    }
+  }
+
+@media only screen and (max-width: 764px) {
+  .language {
+      display: none;
+  }
+}
+
+@media only screen and (max-width: 999px) {
+  .person {
+      display: none;
+  }
+}
